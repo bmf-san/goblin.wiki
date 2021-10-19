@@ -1,4 +1,3 @@
-# Router design
 This is a rough sketch of what the router process.
 
 As you know, HTTP routers connect paths and handlers based on a protocol called HTTP.
