@@ -1,5 +1,5 @@
 Welcome to the goblin wiki!
 
-Table of contents
+Table of contents.
 
-- [Router design]()
+- [Router design](https://github.com/bmf-san/goblin/wiki/Router-design)
